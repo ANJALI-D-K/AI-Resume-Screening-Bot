@@ -1,0 +1,5 @@
+streamlit
+sentence-transformers
+PyPDF2
+torch
+transformers

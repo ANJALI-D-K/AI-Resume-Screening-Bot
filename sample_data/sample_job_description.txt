@@ -1,0 +1,14 @@
+Job Title: Machine Learning Engineer
+
+We are looking for a Machine Learning Engineer proficient in Python, data analysis, and model deployment.  
+The candidate should have experience in building machine learning models and working with frameworks like TensorFlow or PyTorch.  
+Knowledge of Flask or Django for model deployment is preferred.  
+Familiarity with SQL databases and API development will be an added advantage.  
+
+Required Skills:
+- Python
+- Machine Learning
+- TensorFlow
+- Flask or Django
+- SQL
+- API Development
